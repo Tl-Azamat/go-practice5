@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourcePerFileMappings">
+    <file url="file://$PROJECT_DIR$/db.sql" value="320c6829-76c0-46c1-862f-77e1bc4ed171" />
+    <file url="file://$APPLICATION_CONFIG_DIR$/consoles/db/320c6829-76c0-46c1-862f-77e1bc4ed171/console.sql" value="320c6829-76c0-46c1-862f-77e1bc4ed171" />
+  </component>
+</project>
